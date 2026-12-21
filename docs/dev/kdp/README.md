@@ -197,3 +197,4 @@ code, API reference, tests, and user documentation define current behavior.
 | KDP | Title | Status |
 | --- | --- | --- |
 | [18479](18479-schema-driven-cel-processing/README.md) | Schema-driven CEL processing | Proposed |
+| [19378](19378-kyverno-authz-production-readiness/README.md) | Kyverno Authz production readiness | Draft |
